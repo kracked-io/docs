@@ -5,7 +5,7 @@ title: Objects
 
 # Objects
 
-Everything in a map is an object: a cube, a tree model, a car, a spawn marker. Each object has a **type**, which decides its shape and options, and up to 20 **[components](./components)**, which add behavior such as physics, sound or damage.
+Everything in a game is an object: a cube, a tree model, a car, a spawn marker. Each object has a **type**, which decides its shape and options, and up to 20 **[components](./components)**, which add behavior such as physics, sound or damage.
 
 ## Placing objects
 
@@ -14,7 +14,7 @@ The palette at the bottom has two tabs. **Objects** shows every type plus two bu
 | How | Result |
 |---|---|
 | **Drag** an item onto the viewport | Placed on the surface under the cursor |
-| Drag with **Shift** held as you start | Placed at the center of the map |
+| Drag with **Shift** held as you start | Placed at the center of the scene |
 | Drag with **Ctrl** held as you start | Placed at the selected object's position |
 | **Click** an item, then click in the scene | A preview follows the cursor; every click places a copy. Click the item again to stop. |
 | **Right-click** an item while an object is selected | Replaces the selection with a copy of that type. This can't be undone. |
@@ -51,7 +51,7 @@ Select an object to see its options.
 
 ## Grouping
 
-A **Grouper** holds other objects so you can move, rotate and copy them as one. Big maps stay manageable when each building, camp or area is a group.
+A **Grouper** holds other objects so you can move, rotate and copy them as one. Big games stay manageable when each building, camp or area is a group.
 
 - Select an object and **Ctrl+click** (left Ctrl) another to put both in a new Grouper.
 - Select a Grouper and **Ctrl+click** (left Ctrl) objects to add them; **right Ctrl+click** takes them out.
@@ -61,12 +61,12 @@ A **Grouper** holds other objects so you can move, rotate and copy them as one. 
 
 ## Blueprints
 
-A blueprint is a saved object or group you can place again and again, in any map.
+A blueprint is a saved object or group you can place again and again, in any game.
 
 - Select it and click **Save as Blueprint** in the actions. Saving with a name you already used replaces the old one.
 - Your blueprints appear in the palette's **Blueprints** tab. Drag or click them like any object.
 - The trash icon on a blueprint deletes it at once, without asking.
-- Blueprints are stored in this browser only. They don't travel with the map file or to another browser, so keep the original in a map you save.
+- Blueprints are stored in this browser only. They don't travel with the game file or to another browser, so keep the original in a game you save.
 
 ## Object types
 
@@ -108,7 +108,7 @@ Simple shapes. Give them a [Material](./components#material) to texture and colo
 |---|---|
 | **Mesh** | A 3D model: one of the game's or [one you uploaded](./assets). Colorize, Dont Auto Center, Block Vegetation (keeps terrain grass and clutter off it), Force Material. |
 | **Sprite** | A flat image that always faces the camera. Can play a flipbook animation (Frame Time, Frames). |
-| **Terrain** | The ground. One per map. See [Terrain](./terrain). |
+| **Terrain** | The ground. One per game. See [Terrain](./terrain). |
 | **Entity** | A character: Model, Name, Level, Health, Team, Respawn Time. Give it an [AI, Animation and Inventory](./components#characters). |
 | **TextCanvas** | A panel of text: font, size, colors, outline and background. |
 | **Road** | A road laid along points. See [Paths](./paths#roads). |

@@ -4,7 +4,7 @@ import { themes } from 'prism-react-renderer';
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'Kracked Docs',
-  tagline: 'Make maps and mods for Kracked',
+  tagline: 'Make games and mods for Kracked',
   favicon: 'img/logo.webp',
   future: { v4: true },
   url: 'https://docs.kracked.io',
@@ -28,6 +28,26 @@ const config = {
       })
     ]
   ],
+  themes: [
+    [
+      '@easyops-cn/docusaurus-search-local',
+      { hashed: true, docsRouteBasePath: '/', indexBlog: false, highlightSearchTermsOnTargetPage: true, explicitSearchResultPath: true }
+    ]
+  ],
+  plugins: [
+    [
+      'docusaurus-plugin-llms',
+      {
+        title: 'Kracked Docs',
+        description: 'How to make games and mods for Kracked, a free browser FPS, in Kracked Studio, its editor in the browser.',
+        rootContent: 'Every page is also served as Markdown: add .md to its URL. llms-full.txt holds all pages in one file. To drive the editor yourself, start with the AI agents section.',
+        generateMarkdownFiles: true,
+        excludeImports: true,
+        removeDuplicateHeadings: true,
+        includeOrder: ['start.md', 'editor/index.md', 'editor/*.md', 'mods/index.md', 'mods/*.md', 'scripting.md', 'ai/index.md', 'ai/*.md']
+      }
+    ]
+  ],
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
@@ -40,6 +60,7 @@ const config = {
           { to: '/mods', label: 'Mods', position: 'left' },
           { to: '/scripting', label: 'Scripting', position: 'left' },
           { to: '/ai', label: 'AI agents', position: 'left' },
+          { type: 'search', position: 'right' },
           { href: 'https://kracked.io', label: 'Play', position: 'right' },
           { href: 'https://github.com/kracked-io/docs', label: 'GitHub', position: 'right' }
         ]
@@ -62,7 +83,8 @@ const config = {
             items: [
               { label: 'Play', href: 'https://kracked.io' },
               { label: 'Editor', href: 'https://kracked.io/editor.html' },
-              { label: 'Docs on GitHub', href: 'https://github.com/kracked-io/docs' }
+              { label: 'Docs on GitHub', href: 'https://github.com/kracked-io/docs' },
+              { label: 'llms.txt', href: 'https://docs.kracked.io/llms.txt' }
             ]
           }
         ],

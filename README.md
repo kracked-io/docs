@@ -1,6 +1,6 @@
 # Kracked Docs
 
-Source for [docs.kracked.io](https://docs.kracked.io): guides for making Kracked maps and mods.
+Source for [docs.kracked.io](https://docs.kracked.io): guides for making Kracked games and mods.
 
 ## Contributing
 

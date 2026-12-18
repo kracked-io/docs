@@ -29,7 +29,7 @@ Edit or replace files in the default mod. **Keep each file's name and folder**: 
 | `images/` | `.webp` | Interface images and icons |
 | `sounds/` | `.mp3` | Weapon sounds, voices and ambience |
 | `fonts/` | `.woff2` | Fonts, used from `style.css` |
-| `maps/<id>/` | `.webp` | One map's `terrain`, `minimap` and `minimap_colored` images. An agent finds a map's id with `list_assets` (`type: "map"`). |
+| `maps/<id>/` | `.webp` | One game's `terrain`, `minimap` and `minimap_colored` images. An agent finds a game's id with `list_assets` (`type: "map"`). |
 | `style.css` | | Interface styles |
 | `settings.json` | | Recommended game settings |
 
@@ -52,9 +52,9 @@ The file must contain at least one clip. The game uses the first animation clip 
 
 `.mp3` only. Keep the folder the sound came from: `sounds/<folder>/<name>.mp3`.
 
-### Replacing map makers' uploads
+### Replacing creators' uploads {/* #replacing-map-makers-uploads */}
 
-To replace a file a map maker uploaded, name yours after the file's hash, the SHA-256 of the uploaded file: `textures/<hash>.webp`, `models/<hash>.glb` or `sounds/uploads/<hash>.mp3`.
+To replace a file a creator uploaded, name yours after the file's hash, the SHA-256 of the uploaded file: `textures/<hash>.webp`, `models/<hash>.glb` or `sounds/uploads/<hash>.mp3`.
 
 ### `style.css`
 
@@ -140,7 +140,7 @@ Your mod appears in the **MODS** browser for everyone.
 ## Test your mod
 
 1. Upload it, then pick it from **MODS** in the game.
-2. Look at everything you changed, on more than one map.
+2. Look at everything you changed, in more than one game.
 3. Check the interface still reads well if you changed `style.css`.
 
 ## Updating

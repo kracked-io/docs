@@ -5,7 +5,7 @@ title: Mods
 
 # Mods
 
-A mod changes how the game looks and sounds for the player who picks it: new weapon models, retextured maps, different sounds, a restyled interface. It works on every map, official or custom.
+A mod changes how the game looks and sounds for the player who picks it: new weapon models, retextured terrain, different sounds, a restyled interface. It works on every game, official or custom.
 
 A mod is a `.zip` of replacement files. It holds no code: the game swaps its own files for the ones in your zip, matched by path.
 
@@ -28,7 +28,7 @@ A mod is a `.zip` of replacement files. It holds no code: the game swaps its own
 - textures, including terrain and materials
 - sounds and voices
 - interface images, fonts and styles
-- a map's terrain paint and minimap
+- a game's terrain paint and minimap
 - recommended graphics, audio and control settings
 
 **A mod can't change:**
@@ -41,4 +41,4 @@ A mod is a `.zip` of replacement files. It holds no code: the game swaps its own
 ## Next
 
 - [Make a mod](./make): build and upload one
-- [Uploading assets](../editor/assets): add your own models, textures and sounds to a map instead
+- [Uploading assets](../editor/assets): add your own models, textures and sounds to a game instead

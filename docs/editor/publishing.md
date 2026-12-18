@@ -5,7 +5,7 @@ title: Publishing
 
 # Publishing
 
-Publishing puts your map in the game's **Games** browser for every player. Published maps are listed as games in the game's menus. Sign in first (**Account → Login**).
+Publishing puts your game in the **Games** browser for every player. Sign in first (**Account → Login**).
 
 ## Before you publish
 
@@ -23,23 +23,23 @@ Click **Publish** in the top bar.
 
 - **Name** (required, up to 100 characters). Names can't contain links.
 - **Category:** Action, Adventure, Role-Playing, Parkour, Racing, Horror, Sports, Simulation, Puzzles, Arcade or Other.
-- **Thumbnail:** a `.webp` image for the map's card (up to 512 KB and 1024 px). Leave it empty to use the current view.
+- **Thumbnail:** a `.webp` image for the game's card (up to 512 KB and 1024 px). Leave it empty to use the current view.
 
-Click **Upload**. The editor checks the map, makes its minimaps and uploads it with its terrain paint.
+Click **Upload**. The editor checks the game, makes its minimaps and uploads it with its terrain paint.
 
 ## Updating and deleting
 
-Open your published map from **My Files → Games → My Games** and publish again. The window reads **Update Game** and replaces the published version under the same listing. A match already running the old version keeps going, but players who try to join it get an error until it ends.
+Open your published game from **My Files → Games → My Games** and publish again. The window reads **Update Game** and replaces the published version under the same listing. A match already running the old version keeps going, but players who try to join it get an error until it ends.
 
-**Delete** in the same window unpublishes the map. It asks first and can't be undone.
+**Delete** in the same window unpublishes the game. It asks first and can't be undone.
 
-A published map keeps its own copy of every file it uses. Changing or deleting an upload later doesn't change the published map until you publish again.
+A published game keeps its own copy of every file it uses. Changing or deleting an upload later doesn't change the published game until you publish again.
 
 ## After publishing
 
-Your map appears in **Games**. Clicking it joins a running match on it or starts a new one. **Host Game** starts a match with your choice of mode, up to 32 players, **Fill with bots** and **Private game**. Pick a mode your map supports.
+Your game appears in **Games**. Clicking it joins a running match on it or starts a new one. **Host Game** starts a match with your choice of mode, up to 32 players, **Fill with bots** and **Private game**. Pick a mode your game supports.
 
-Players can vote on your map from the main menu.
+Players can vote on your game from the main menu.
 
 ## Limits
 
@@ -49,12 +49,12 @@ Players can vote on your map from the main menu.
 | Physics bodies (Physics, Destructibles, vehicles, characters) | 3,000 |
 | Components per object | 20 |
 | Terrains | 1 |
-| Map data | 8 MB |
+| Game data | 8 MB |
 | Terrain paint | 16 MB, 4096 px |
 | Thumbnail | 512 KB, 1024 px |
-| Uploaded files used by one map | 500 |
-| Total download for one map | 100 MB |
-| Published maps per account | 50 |
+| Uploaded files used by one game | 500 |
+| Total download for one game | 100 MB |
+| Published games per account | 50 |
 | Storage per account | 100 MB |
 
 The stats in the viewport's corner show your counts against the first two limits and turn red when you go over.

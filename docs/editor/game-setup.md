@@ -5,16 +5,16 @@ title: Game setup
 
 # Game setup
 
-The **Game** tab holds settings for the whole map: which modes it plays, the lighting and weather, the play area and the camera. Click empty space to deselect, then open **Game**.
+The **Game** tab holds settings for the whole game: which modes it plays, the lighting and weather, the play area and the camera. Click empty space to deselect, then open **Game**.
 
 <img className="side" src="/img/editor/game-tab.jpg" alt="The Game tab" width="370" />
 
-1. **Modes:** the game modes this map supports. Pick at least one.
-2. **Add Component:** add map-wide components, such as GlobalAudio for music.
+1. **Modes:** the game modes this game supports. Pick at least one.
+2. **Add Component:** add game-wide components, such as GlobalAudio for music.
 3. **Environment:** time of day, weather, sky, fog and ocean.
 4. **MapBounds**, **Camera** and **Minimap.** These three and Environment are always there and can't be removed.
 
-Under Modes, **Game Logic → Edit** changes the weapons, projectiles and effects on this map. See [Weapons and effects](./weapons).
+Under Modes, **Game Logic → Edit** changes the weapons, projectiles and effects in this game. See [Weapons and effects](./weapons).
 
 ## Game modes
 
@@ -26,7 +26,7 @@ Under Modes, **Game Logic → Edit** changes the weapons, projectiles and effect
 | **Conquest** | 2 | 100 points | 8 min | 1 or more Zones |
 | **Search and Destroy** | 2 | 4 rounds | 2 min a round | Zones A and B |
 
-Players who press play on your map, and **Test**, get the first ticked mode in this order: Team Deathmatch, GroundWar, Free For All, Conquest, Search and Destroy. A new map has Team Deathmatch ticked: untick it to play another mode first. Teams are drawn from US, RU, CN and DE; team modes use the first two.
+Players who press play on your game, and **Test**, get the first ticked mode in this order: Team Deathmatch, GroundWar, Free For All, Conquest, Search and Destroy. A new game has Team Deathmatch ticked: untick it to play another mode first. Teams are drawn from US, RU, CN and DE; team modes use the first two.
 
 ### Spawn points
 
@@ -41,7 +41,7 @@ Players appear at objects with a [SpawnPoint](./components#spawn-points) compone
 
 Ground War, Conquest and Search and Destroy are played over [Zones](./paths#zones).
 
-- **Ground War:** the zones are a front line, taken in order of **Zone ID**. The first zone starts owned by the first team and the third by the second team. Place at least 3, in order across the map.
+- **Ground War:** the zones are a front line, taken in order of **Zone ID**. The first zone starts owned by the first team and the third by the second team. Place at least 3, in order across the play area.
 - **Conquest:** each kill scores a point, and a team holding most of the zones scores every second. The team with more players in a zone takes it.
 - Zones marked **Optional** don't count toward the line in Ground War.
 - **Tools → Other → Assign Points** numbers every Zone in order.
@@ -94,12 +94,12 @@ The play area. Players outside it are warned, killed, respawned or stopped, as y
 
 ## Navmesh
 
-The navmesh is the map of where characters and vehicles can move. AI characters use it to find their way.
+The navmesh marks where characters and vehicles can move. AI characters use it to find their way.
 
 - **Tools → Navmesh → Bake** builds it. A progress window lets you cancel.
 - It's built from objects with Physics that are fixed in place, solid and collide with players, the terrain, and Destructibles that break. Entities, vehicles and Zones are left out. Climbable ladders become links.
 - It covers only the play area and the ground above the ocean.
 - **Show/Hide** draws it: blue for walking, orange for vehicles.
-- Bake again after changing the layout, then save the map.
+- Bake again after changing the layout, then save the game.
 
 If baking fails, the message says why: no play area, nothing solid inside it, or a play area too large to bake.

@@ -7,24 +7,24 @@ title: Saving and files
 
 ## My Files
 
-**File → My Files** opens your maps, uploads and blueprints. Tabs: **Games**, **Mods**, **Models**, **Textures**, **Sounds**, **Animations**, **Blueprints** and **Logic** (see [Weapons and effects](./weapons)).
+**File → My Files** opens your games, uploads and blueprints. Tabs: **Games**, **Mods**, **Models**, **Textures**, **Sounds**, **Animations**, **Blueprints** and **Logic** (see [Weapons and effects](./weapons)).
 
 ![My Files, Games tab](/img/editor/my-files.jpg)
 
-**My Games** shows your published maps and the storage bar, plus:
+**My Games** shows your published games and the storage bar, plus:
 
-1. **New:** start a new map.
-2. **From File:** open a map `.json` file.
-3. **From Clipboard:** open map JSON you copied.
+1. **New:** start a new game.
+2. **From File:** open a game `.json` file.
+3. **From Clipboard:** open game JSON you copied.
 4. **From Backup:** open one of your backups.
-5. **Official:** open one of the official maps as a starting point.
+5. **Official:** open one of the official games as a starting point.
 6. **Local:** work from a folder on your computer (below).
 
-**Examples**, after Local, holds sample maps to learn from, such as one set up for [Search and Destroy](./game-setup#search-and-destroy).
+**Examples**, after Local, holds sample games to learn from, such as one set up for [Search and Destroy](./game-setup#search-and-destroy).
 
-Opening a map replaces the one that's open. The open map is saved to your backups first if it has anything in it.
+Opening a game replaces the one that's open. The open game is saved to your backups first if it has anything in it.
 
-The asset tabs (Models, Textures, Sounds, Animations) hold the files you upload for your maps. See [Uploading assets](./assets).
+The asset tabs (Models, Textures, Sounds, Animations) hold the files you upload for your games. See [Uploading assets](./assets).
 
 ## Saving
 
@@ -33,24 +33,24 @@ The asset tabs (Models, Textures, Sounds, Animations) hold the files you upload 
 | **File → Save → To File** | A `.json` file you download | Keeping and sharing your work |
 | **File → Save → To Clipboard** | Your clipboard | Pasting into another browser or a chat |
 | **File → Save → As Backup** | This browser | Quick checkpoints |
-| **File → Save → To Folder** | The local folder the map came from | Working in a folder, with version control |
+| **File → Save → To Folder** | The local folder the game came from | Working in a folder, with version control |
 | **Publish** | The game | Letting people play it. See [Publishing](./publishing). |
 
-The map file holds everything in the map: objects, terrain, paint, settings and the baked navmesh. It doesn't hold your [blueprints](./objects#blueprints) or the files you uploaded; it points to the uploads.
+The game file holds everything in the game: objects, terrain, paint, settings and the baked navmesh. It doesn't hold your [blueprints](./objects#blueprints) or the files you uploaded; it points to the uploads.
 
 ## Backups
 
-The editor saves a backup in your browser every 30 minutes (change it in [Settings](./controls#settings), or 0 to turn it off), and before opening another map.
+The editor saves a backup in your browser every 30 minutes (change it in [Settings](./controls#settings), or 0 to turn it off), and before opening another game.
 
-**File → Backups** lists them by name and time, each with **Load** and **Delete**, plus **Delete All**. Backups stay until you delete them. They live in this browser only: clearing your browser's site data deletes them, so save important maps to a file.
+**File → Backups** lists them by name and time, each with **Load** and **Delete**, plus **Delete All**. Backups stay until you delete them. They live in this browser only: clearing your browser's site data deletes them, so save important games to a file.
 
 ## Local folders
 
-In Chrome and Edge, **My Files → Games → Local** lets you keep maps as folders on your computer:
+In Chrome and Edge, **My Files → Games → Local** lets you keep games as folders on your computer:
 
 - **Open Folder** picks a folder. **Reconnect** restores access after the browser restarts, and **Change Folder** picks another.
-- **New** makes a map folder inside it.
-- Each map folder holds `data.json` (the map), `terrain.webp` (the paint), `meta.json`, `image.webp` and the minimaps.
+- **New** makes a game folder inside it.
+- Each game folder holds `data.json` (the game), `terrain.webp` (the paint), `meta.json`, `image.webp` and the minimaps.
 - **File → Save → To Folder** saves back to it, and backups are also written there.
 
 Folders work well with git: you can see what changed and go back to any version.
@@ -65,7 +65,7 @@ Folders work well with git: you can see what changed and go back to any version.
 | Moving, rotating and scaling | Editing points on paths and zones |
 | Changing options | The grouping tools |
 | Adding and removing components | Snap To Terrain, Flip XZ, Paste Options |
-| Opening a map | Snap Objects To Grid, Assign Points |
+| Opening a game | Snap Objects To Grid, Assign Points |
 | | Swapping a type with right-click |
 
 Save a backup before using a tool that can't be undone.

@@ -15,15 +15,15 @@ Claude Code drives the editor through **Claude in Chrome**, Anthropic's Chrome e
    claude --chrome
    ```
    To connect every session without the flag, run `/chrome` and pick **Enabled by default**.
-3. Open the editor at [kracked.io/editor.html](https://kracked.io/editor.html) and open or create a map.
+3. Open the editor at [kracked.io/editor.html](https://kracked.io/editor.html) and open or create a game.
 4. Ask Claude to check the connection:
    ```text
-   In the Kracked Studio tab, run window.editorTools.call('get_map') and tell me what's in the map.
+   In the Kracked Studio tab, run window.editorTools.call('get_map') and tell me what's in the game.
    ```
 
 Depending on your extension settings, it may ask you to allow kracked.io first.
 
-## Seeing the map
+## Seeing the game {/* #seeing-the-map */}
 
 `view_map` returns a picture of the viewport, but through the extension it comes back as text Claude can't see. Use `view_map` only to move the camera, then have Claude screenshot the tab. The same goes for `test_view`: screenshot the test tab instead.
 
@@ -44,7 +44,7 @@ grouped under one Grouper so I can move them together.
 ```
 
 ```text
-Play-test the map: spawn, walk from the spawn to the north base, and tell me anything
+Play-test the game: spawn, walk from the spawn to the north base, and tell me anything
 the player can't get past or anything floating.
 ```
 
