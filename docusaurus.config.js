@@ -61,8 +61,8 @@ const config = {
           { to: '/scripting', label: 'Scripting', position: 'left' },
           { to: '/ai', label: 'AI agents', position: 'left' },
           { type: 'search', position: 'right' },
-          { href: 'https://kracked.io', label: 'Play', position: 'right' },
-          { href: 'https://github.com/kracked-io/docs', label: 'GitHub', position: 'right' }
+          { href: 'https://kracked.io', html: 'Play', position: 'right', className: 'nav-play' },
+          { href: 'https://github.com/kracked-io/docs', position: 'right', className: 'nav-icon nav-icon--github', 'aria-label': 'GitHub repository' }
         ]
       },
       footer: {
