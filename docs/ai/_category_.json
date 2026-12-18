@@ -1,0 +1,5 @@
+{
+  "label": "AI agents",
+  "position": 5,
+  "link": { "type": "doc", "id": "ai/index" }
+}

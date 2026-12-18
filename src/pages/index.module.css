@@ -1,0 +1,114 @@
+.hero {
+  position: relative;
+  min-height: 60vh;
+  display: flex;
+  align-items: flex-end;
+  margin-top: calc(-1 * var(--ifm-navbar-height));
+  padding: calc(var(--ifm-navbar-height) + 4rem) 0 5rem;
+  background:
+    linear-gradient(180deg, rgba(17, 18, 20, 0.2) 0%, rgba(17, 18, 20, 0.55) 55%, #111214 100%),
+    linear-gradient(90deg, rgba(17, 18, 20, 0.6) 0%, rgba(17, 18, 20, 0) 70%),
+    url('/img/alpine.webp') center / cover no-repeat;
+}
+
+.inner {
+  width: 100%;
+  max-width: var(--ifm-container-width-xl);
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.title {
+  display: flex;
+  align-items: flex-end;
+  gap: 0;
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  line-height: 1.42;
+  margin: 0;
+  border: 0;
+}
+
+.title span {
+  font-size: 0.99em;
+  line-height: 1.34;
+  text-transform: none;
+  color: rgba(203, 203, 203, 0.536);
+  background: rgba(0, 0, 0, 0.45);
+  padding: 0.04em 0.18em 0.04em 0.09em;
+}
+
+.tagline {
+  max-width: 34rem;
+  margin: 1.2rem 0 2rem;
+  font-size: 1.3rem;
+  color: #e8edf3;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.2rem;
+  width: 100%;
+  max-width: var(--ifm-container-width-xl);
+  margin: -2rem auto 5rem;
+  padding: 0 2rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: rgba(0, 0, 0, 0.4);
+  border: 0;
+  color: inherit;
+  transition: background-color 120ms, color 120ms;
+}
+
+.card:hover, .card:focus-visible {
+  color: #171b20;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.94);
+}
+
+.card:hover p, .card:focus-visible p {
+  color: #171b20;
+}
+
+.card:hover h2, .card:focus-visible h2 {
+  color: #171b20;
+}
+
+.card img {
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  width: 100%;
+  filter: saturate(0.85) brightness(0.9);
+}
+
+.card div {
+  padding: 1.2rem 1.4rem 1.4rem;
+}
+
+.card h2 {
+  font-size: 1rem;
+  margin: 0 0 0.6rem;
+  padding: 0;
+  border: 0;
+}
+
+.card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #a9adb3;
+}
+
+.actions :global(.button--secondary) {
+  background: rgba(0, 0, 0, 0.45);
+  border-color: transparent;
+  color: #e6e6e6;
+}
