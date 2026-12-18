@@ -130,7 +130,7 @@ h3 {
   background: rgba(255, 255, 255, 0.94);
 }
 
-.menu__link--active.menu__link--sublist:not(:hover) {
+.menu__link--active.menu__link--sublist:not(:hover, [aria-current='page']) {
   color: #fff;
 }
 
@@ -378,7 +378,7 @@ pre {
   transition: box-shadow 120ms, color 120ms;
 }
 
-.menu__list-item-collapsible .menu__link:hover {
+.menu__list-item-collapsible .menu__link:hover, .menu__list-item-collapsible .menu__link[aria-current='page'] {
   color: #171b20;
   box-shadow: inset 0 0 0 100vmax rgba(255, 255, 255, 0.94);
 }
