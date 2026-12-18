@@ -46,7 +46,7 @@ More groups:
 | 2 | Not players or shots |
 | 4 | Only shots and characters |
 
-Every physics body counts toward the map's [3,000 physics limit](./publishing#limits).
+Every physics body counts toward the game's [3,000 physics limit](./publishing#limits).
 
 ## Destructible
 
@@ -87,7 +87,7 @@ For an **Entity** (and some for Groupers and vehicles):
 
 | Component | Per object | What it does |
 |---|---|---|
-| **GlobalAudio** | up to 10 | Plays everywhere: music, ambience. Volume, Rate, Loop, Secondary Audio, Play Randomly. Also on the Game tab for map-wide sound. |
+| **GlobalAudio** | up to 10 | Plays everywhere: music, ambience. Volume, Rate, Loop, Secondary Audio, Play Randomly. Also on the Game tab for game-wide sound. |
 | **PositionalAudio** | up to 20 | Plays from the object and fades with distance: RefDistance, Distance Model, Rolloff Factor, Max Distance, Delay, On Server. |
 
 ## Triggers
@@ -127,7 +127,7 @@ Triggers run only in a hosted game, not in a [test](./testing).
 | **Foliage** | Marks a Mesh or Grouper as foliage |
 | **Interact** | Adds a volume players can interact with: Padding, Offset |
 
-## Map and performance
+## Minimap and performance {/* #map-and-performance */}
 
 | Component | What it does |
 |---|---|

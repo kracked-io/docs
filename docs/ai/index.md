@@ -5,9 +5,9 @@ title: AI agents
 
 # AI agents
 
-Kracked Studio exposes its editing tools to AI agents such as **Claude Code** and **OpenAI Codex**. An agent can build, paint, view and play-test your map. Each edit is one normal undo step.
+Kracked Studio exposes its editing tools to AI agents such as **Claude Code** and **OpenAI Codex**. An agent can build, paint, view and play-test your game. Each edit is one normal undo step.
 
-These are the same operations you do by hand. The agent works in your browser, on the map you have open, and never publishes: publishing stays your call.
+These are the same operations you do by hand. The agent works in your browser, on the game you have open, and never publishes: publishing stays your call.
 
 ## How agents reach the tools
 
@@ -20,7 +20,7 @@ Set up your agent:
 - [Claude Code](./claude-code)
 - [OpenAI Codex](./codex)
 
-To have an agent make models for your map too, connect it to [Blender](./blender).
+To have an agent make models for your game too, connect it to [Blender](./blender).
 
 ## Rules every tool follows
 
@@ -35,7 +35,7 @@ Some tools can't be undone. See [Tools that can't be undone](./tools#tools-that-
 ## A good order of work
 
 1. `get_map`: settings, counts and limits.
-2. `new_map` with the `quickstart` template, or `load_map` to open an existing map.
+2. `new_map` with the `quickstart` template, or `load_map` to open an existing game.
 3. `list_types` and `describe_types`: learn the object types and components before using them. Never guess an option name.
 4. **Terrain:** size it, shape it coarsely with `set_terrain_heights`, refine with `sculpt_terrain`, then `paint_terrain`.
 5. **Structures:** big pieces first with `add_blueprint` and `add_objects`, grouped under Groupers. Rest them on the ground with `snap_to_terrain`.
@@ -63,7 +63,7 @@ After every step, look at the result with `view_map`. A step isn't done until it
 Paste this at the start of a session so your agent knows the ground rules:
 
 ```text
-You are editing a map in Kracked Studio (the editor at kracked.io/editor.html) through its tools.
+You are editing a game in Kracked Studio (the editor at kracked.io/editor.html) through its tools.
 Call get_map first. Read each tool's description before you first use it, and use
 describe_types instead of guessing option names. Batch edits into as few calls as you can.
 After each step, check the result with view_map. Save a backup with save_map before using any

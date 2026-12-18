@@ -22,9 +22,9 @@ Codex drives the editor through the [Chrome DevTools MCP server](https://github.
    async () => await window.editorTools.call('get_map')
    ```
 
-The DevTools server starts its own Chrome profile, so you aren't signed in there. Sign in to Kracked in that window if you need your uploads or published maps. To reuse your everyday Chrome instead, see the server's README.
+The DevTools server starts its own Chrome profile, so you aren't signed in there. Sign in to Kracked in that window if you need your uploads or published games. To reuse your everyday Chrome instead, see the server's README.
 
-## Seeing the map
+## Seeing the game {/* #seeing-the-map */}
 
 `view_map` returns the picture as base64 text through `evaluate_script`. Let `view_map` frame the camera, then use the server's `take_screenshot`:
 
@@ -35,7 +35,7 @@ async () => await window.editorTools.call('view_map', { top: true })
 ## Example requests
 
 ```text
-List every Car in the map with find_objects, then move them all 2 m up and snap them to the terrain.
+List every Car in the game with find_objects, then move them all 2 m up and snap them to the terrain.
 ```
 
 ```text

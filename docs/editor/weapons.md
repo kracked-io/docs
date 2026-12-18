@@ -5,7 +5,7 @@ title: Weapons and effects
 
 # Weapons and effects
 
-Change how the game's weapons, projectiles and effects behave on your map, or add new ones. Changes are saved in the map and apply only to it.
+Change how the game's weapons, projectiles and effects behave in your game, or add new ones. Changes are saved in the game and apply only to it.
 
 :::note[New]
 This editor is new and still changing.
@@ -19,7 +19,7 @@ Pick **Items** (weapons and equipment), **Projectiles** or **Effects** on the le
 
 - Click a card to edit it. A **!** marks an entry you've changed.
 - **New Item** (or Projectile, Effect) adds an entry based on a **Template** you pick. Up to 156 new entries per kind. The template also sets a new item's loadout slot: start from a pistol for a sidearm, a rifle for a primary.
-- The card's buttons copy its ID or remove it. Removing one of the game's own entries takes it off this map; **Reset All** brings it back.
+- The card's buttons copy its ID or remove it. Removing a built-in entry takes it out of this game; **Reset All** brings it back.
 - **Reset All** puts every entry of that kind back to the game's defaults and removes the new ones.
 
 ## Edit an entry
@@ -51,5 +51,5 @@ To link entries, set an item's `projectile` or `effect`, or a projectile's `opts
 
 ## Where they show up
 
-- Players on your map see your items in their loadout. To try one, click **Test** and pick it in your loadout.
+- Players in your game see your items in their loadout. To try one, click **Test** and pick it in your loadout.
 - The **Inventory** component and the **Destructible** component's effect options list your entries next to the game's own.

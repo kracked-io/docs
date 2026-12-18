@@ -394,3 +394,56 @@ pre {
   color: #171b20;
   background: #ffb300;
 }
+
+/* search: square, see-through black, active result turns white like the sidebar */
+:root {
+  --search-local-modal-background: #101520;
+  --search-local-modal-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+  --search-local-hit-background: rgba(0, 0, 0, 0.4);
+  --search-local-hit-shadow: none;
+  --search-local-hit-color: #fff;
+  --search-local-hit-active-color: #171b20;
+  --search-local-highlight-color: #fff;
+  --search-local-muted-color: #8a9099;
+  --search-local-input-active-border-color: #fff;
+}
+
+.navbar__search-input {
+  border-radius: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  color: #fff;
+  font-weight: 700;
+}
+
+.navbar__search-input::placeholder {
+  color: #8a9099;
+}
+
+[class*='searchBar'] [class*='dropdownMenu'], [class*='searchBar'] [class*='suggestion'], [class*='searchQueryInput'], [class*='searchResultItem'] {
+  border-radius: 0 !important;
+}
+
+[class*='searchBar'] [class*='cursor'] {
+  background: rgba(255, 255, 255, 0.94) !important;
+}
+
+[class*='searchBar'] [class*='cursor'] * {
+  color: #171b20 !important;
+}
+
+.search-result-match, [class*='searchBar'] mark, [class*='searchResultItem'] mark {
+  padding: 0 2px;
+  background: rgba(255, 255, 255, 0.94) !important;
+  color: #171b20 !important;
+}
+
+[class*='searchQueryInput'], [class*='searchVersionInput'] {
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  background: rgba(0, 0, 0, 0.4) !important;
+  color: #fff !important;
+}
+
+[class*='searchQueryInput']:focus {
+  border-color: #fff !important;
+  outline: none;
+}

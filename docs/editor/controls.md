@@ -85,7 +85,7 @@ Shortcuts don't work while a text field has focus. Click the viewport first.
 | Setting | Default | What it does |
 |---|---|---|
 | Resolution Scale | | Renders the viewport at a lower resolution to run faster |
-| Move Camera To Spawn | Off | Start the camera at the first spawn point when a map loads |
+| Move Camera To Spawn | Off | Start the camera at the first spawn point when a game loads |
 | Group Large Objects | Off | Off: the grouping tools skip objects scaled 100 or more in X or Z |
 | Backup Frequency (Minutes) | 30 | How often to save a backup. 0 turns it off. |
 

@@ -5,7 +5,7 @@ title: Uploading assets
 
 # Uploading assets
 
-Upload your own models, textures, sounds and animations, then use them in your maps. Unlike a mod, an asset adds something new instead of replacing the game's files.
+Upload your own models, textures, sounds and animations, then use them in your games. Unlike a mod, an asset adds something new instead of replacing the game's files.
 
 ## Upload
 
@@ -36,19 +36,19 @@ Models are centered on their bounding box when placed, unless you tick **Dont Au
 
 An animation `.glb` must contain at least one clip.
 
-## Use them in a map
+## Use them in a game {/* #use-them-in-a-map */}
 
 - **Models:** add a **Mesh** and pick your model with the button next to **Model**. Vehicles take uploaded models too: see [Your own vehicle model](./vehicles#your-own-vehicle-model).
 - **Textures:** pick them in a [Material](./components#material) or the terrain's texture slots.
 - **Sounds:** pick them in [GlobalAudio or PositionalAudio](./components#sound).
 
-The pickers list your own uploads. When you publish, the map keeps its own copy of every file it uses.
+The pickers list your own uploads. When you publish, the game keeps its own copy of every file it uses.
 
 ## Replace and delete
 
-- **Replace** on an asset swaps in a new file, keeping its name. Maps that already use it keep the old file until you pick it again and republish.
-- **Delete** asks first. Maps that already use the file keep their copy.
+- **Replace** on an asset swaps in a new file, keeping its name. Games that already use it keep the old file until you pick it again and republish.
+- **Delete** asks first. Games that already use the file keep their copy.
 
 ## Who can see your uploads
 
-Models, textures, sounds and animations are listed only for you. Mods and maps are listed for everyone. A file used in a published map is downloaded by everyone who plays it.
+Models, textures, sounds and animations are listed only for you. Mods and games are listed for everyone. A file used in a published game is downloaded by everyone who plays it.

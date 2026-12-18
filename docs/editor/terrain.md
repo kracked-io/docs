@@ -5,7 +5,7 @@ title: Terrain
 
 # Terrain
 
-The terrain is the ground of your map: a height grid you sculpt and paint with up to five textures. A map has at most one terrain. It stays centered on the map and can be scaled wider and longer, but not taller: sculpt it for height.
+The terrain is the ground of your game: a height grid you sculpt and paint with up to five textures. A game has at most one terrain. It stays centered and can be scaled wider and longer, but not taller: sculpt it for height.
 
 Add one from the palette (**Terrain**). A new terrain comes with [Grass, Clutter and Physics](#grass-and-clutter) components.
 
@@ -67,7 +67,7 @@ Lays copies of a model end to end, for walls, fences and curbs that follow the g
 | **Subdivide** | Doubles Inner Segments, up to 1500 |
 | **Clear Paint** | Removes all paint |
 | **Raise To Stencils** | Raises the ground up to the objects marked **Stencil** in their [actions](./objects#actions) |
-| **Mirror** | Copies one half of the terrain onto the other, mirrored, for symmetric maps |
+| **Mirror** | Copies one half of the terrain onto the other, mirrored, for symmetric layouts |
 | **Expand / Shrink** | Adds or removes a band of ground around the edge, keeping what's in the middle |
 | **Shift Left / Right / Up / Down** | Slides the terrain 5 cells. Objects move with it. |
 | **Lift Up / Push Down** | Raises or lowers all of it by 5. Objects move with it. |
