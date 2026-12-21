@@ -11,7 +11,7 @@ Publishing puts your game in the **Games** browser for every player. Sign in fir
 
 1. Bake the [navmesh](./game-setup#navmesh) (**Tools → Navmesh → Bake**) so bots can move.
 2. [Test](./testing) it.
-3. Check that each [mode](./game-setup#game-modes) you picked has what it needs.
+3. Check that your [mode preset](./game-setup#game-modes) has what it needs.
 4. Frame a good view in the viewport: if you don't pick a thumbnail, the editor takes a picture of the current view.
 5. Save a copy to a file (**File → Save → To File**).
 

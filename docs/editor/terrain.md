@@ -84,4 +84,4 @@ Lays copies of a model end to end, for walls, fences and curbs that follow the g
 - Shape the big landforms with a large radius first, then detail with a small one.
 - Paint the main texture with a big brush at full opacity, then blend others at low opacity.
 - Use **Snap To Terrain** in an object's [actions](./objects#actions) to sit objects on the ground after sculpting.
-- An agent can sculpt and paint for you with exact numbers: see [AI agents](../ai).
+- For mountains, valleys and other natural landscapes, an agent can [start from a real elevation grid](../ai#mountains-and-valleys).

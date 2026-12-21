@@ -37,10 +37,10 @@ Some tools can't be undone. See [Tools that can't be undone](./tools#tools-that-
 1. `get_map`: settings, counts and limits.
 2. `new_map` with the `quickstart` template, or `load_map` to open an existing game.
 3. `list_types` and `describe_types`: learn the object types and components before using them. Never guess an option name.
-4. **Terrain:** size it, shape it coarsely with `set_terrain_heights`, refine with `sculpt_terrain`, then `paint_terrain`.
+4. **Terrain:** check `get_terrain`, size the ground and follow [Mountains and valleys](#mountains-and-valleys) for natural landscapes. Refine with `sculpt_terrain`, then `paint_terrain`.
 5. **Structures:** big pieces first with `add_blueprint` and `add_objects`, grouped under Groupers. Rest them on the ground with `snap_to_terrain`.
 6. **Paths:** Roads, Ropes, Zones and SplineMeshes, then `snap_points`.
-7. **Gameplay:** spawn points and the objects each game mode needs.
+7. **Gameplay:** inspect `describe_types` for `Map`, choose one `preset` and its `playerDefinition`, then place spawns and the objects the [preset](../editor/game-setup#game-modes) needs. Use [GameObjects](../editor/gameobjects) already available in the game.
 8. **Detail:** `scatter_blueprint` for rocks, trees and clutter, last.
 9. **Finish:** `validate_map` until it passes, `bake_navmesh`, `render_minimap`.
 10. **Play-test** with the [test tools](./testing), then `save_map`.
@@ -58,6 +58,18 @@ After every step, look at the result with `view_map`. A step isn't done until it
 | Baking the navmesh early | Bake once the layout is final, and again after layout changes |
 | Calling it done from the tool results | `view_map`, then play-test |
 
+## Mountains and valleys
+
+When the user asks for mountains, valleys, ridges, canyons or realistic terrain, **start with a real heightmap** unless they explicitly want a synthetic style. Random noise, scattered cones and a painted satellite photo cannot supply the underlying landforms.
+
+1. Use the user's elevation data first. For a named place, get a digital elevation model (DEM) covering that location. For a fictional valley, choose real terrain with a similar shape. For US terrain, [USGS The National Map](https://www.usgs.gov/the-national-map-data-delivery) is one source. Record the source and the area you used.
+2. Read `get_terrain` and size the ground before importing. Crop the DEM to the map's aspect ratio. Decode elevations in meters, fill missing samples from neighboring terrain and resample to a rectangular grid. Preserve connected ridges, passes and drainage channels.
+3. Put north at the top. The first row is the north edge (−Z), the last is south (+Z). Columns go west to east (+X). Subtract a local baseline and scale all heights together to fit the play area. Check the water level.
+4. Back up an existing map. Send the grid to `set_terrain_heights` with `mode: "set"` **once for the whole map**. Each call stretches the grid across the full terrain. Use `sculpt_terrain` for local work such as flattening a spawn or cutting a road through a pass.
+5. Check `view_map` from above and at player height. Follow the valley floor, cross a pass and check slopes on foot with `test_input`. Keep steep rock faces away from required routes. Paint after shaping and bake the navmesh after placement.
+
+If you can't access elevation data, say so and request a heightmap or permission to approximate it. Never silently substitute noise. Report the real source, any changes to vertical scale and what you play-tested.
+
 ## A starter prompt
 
 Paste this at the start of a session so your agent knows the ground rules:
@@ -66,6 +78,7 @@ Paste this at the start of a session so your agent knows the ground rules:
 You are editing a game in Kracked Studio (the editor at kracked.io/editor.html) through its tools.
 Call get_map first. Read each tool's description before you first use it, and use
 describe_types instead of guessing option names. Batch edits into as few calls as you can.
+For mountains and valleys, use a real elevation grid. Tell me if you cannot get one.
 After each step, check the result with view_map. Save a backup with save_map before using any
 tool that can't be undone. Never publish: leave that to me.
 ```

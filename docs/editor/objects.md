@@ -100,7 +100,7 @@ Simple shapes. Give them a [Material](./components#material) to texture and colo
 
 ### Vehicles
 
-**Car**, **Tank**, **Turret**, **Boat**, **Helicopter**, **Walker**, **Train** and **Airplane**. Players can get in and drive them. See [Vehicles](./vehicles) for their seats, options and how to make your own vehicle model in Blender.
+Place **Vehicle** and choose a **Config** such as Car, Tank, Turret, Boat, Helicopter, Walker, Train or Airplane. Players can get in and drive them. See [Vehicles](./vehicles) for their seats, options and how to make your own vehicle model in Blender.
 
 ### Models, characters and paths
 
@@ -109,7 +109,7 @@ Simple shapes. Give them a [Material](./components#material) to texture and colo
 | **Mesh** | A 3D model: one of the game's or [one you uploaded](./assets). Colorize, Dont Auto Center, Block Vegetation (keeps terrain grass and clutter off it), Force Material. |
 | **Sprite** | A flat image that always faces the camera. Can play a flipbook animation (Frame Time, Frames). |
 | **Terrain** | The ground. One per game. See [Terrain](./terrain). |
-| **Entity** | A character: Model, Name, Level, Health, Team, Respawn Time. Give it an [AI, Animation and Inventory](./components#characters). |
+| **Entity** | Pick a **Config**, set Team and Respawn Time, then equip the character. See [Spawn an entity](./entities#spawn-an-entity). |
 | **TextCanvas** | A panel of text: font, size, colors, outline and background. |
 | **Road** | A road laid along points. See [Paths](./paths#roads). |
 | **Rope** | A cable or rope between points. See [Paths](./paths#ropes). |

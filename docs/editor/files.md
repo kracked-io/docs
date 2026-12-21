@@ -7,7 +7,7 @@ title: Saving and files
 
 ## My Files
 
-**File → My Files** opens your games, uploads and blueprints. Tabs: **Games**, **Mods**, **Models**, **Textures**, **Sounds**, **Animations**, **Blueprints** and **Logic** (see [Weapons and effects](./weapons)).
+**File → My Files** opens your games, uploads and blueprints. Tabs: **Games**, **Mods**, **Models**, **Textures**, **Sounds**, **Animations**, [**GameObjects**](./gameobjects) and **Blueprints**.
 
 ![My Files, Games tab](/img/editor/my-files.jpg)
 

@@ -80,7 +80,7 @@ For an **Entity** (and some for Groupers and vehicles):
 
 - **AI:** Combat, Behavior, Sounds and Pathing groups. AI moves on the [navmesh](./game-setup#navmesh).
 - **Animation:** Ragdoll, FPS, and a pick for each animation.
-- **Inventory:** the item in each slot.
+- **Inventory:** pick an [Item](./weapons) for each slot. See [Spawn an entity](./entities#spawn-an-entity) for a guard you can equip.
 - **Nametag:** the text over its head. Text, Color, Font Size, Icon Size, View Dist, Offset, Show Healthbar, Ignore Team, Hide Vis.
 
 ## Sound

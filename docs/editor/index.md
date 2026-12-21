@@ -19,10 +19,11 @@ When the editor opens, **My Files** opens too. Pick a game to start from or clos
 4. **Toolbar:** gizmo mode, duplicate and snapping. See [Toolbar](./controls#toolbar).
 5. **Shading:** solid, normals or wireframe. It changes only how the editor draws the scene.
 6. **Stats:** objects, physics bodies, triangles and vertices in the game. A count turns red when it goes over its [limit](./publishing#limits).
-7. **Sidebar** with three tabs:
-   - **Game:** game-wide settings such as game modes, lighting, weather and play area. See [Game setup](./game-setup).
+7. **Sidebar** with four tabs:
+   - **Game:** mode preset, [GameObjects](./gameobjects), lighting, weather and play area. See [Game setup](./game-setup).
    - **Object:** the options and components of the selected object. Selecting an object switches to this tab. See [Objects](./objects).
    - **Scene:** a searchable list of every object in the game.
+   - **History:** review edits to the current scene.
 8. **Palette:** every object type and blueprint, ready to drag into the scene. The arrow above its right edge hides and shows it.
 
 ### The Scene tab

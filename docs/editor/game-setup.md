@@ -5,16 +5,14 @@ title: Game setup
 
 # Game setup
 
-The **Game** tab holds settings for the whole game: which modes it plays, the lighting and weather, the play area and the camera. Click empty space to deselect, then open **Game**.
+Click empty space to deselect, then open **Game**.
 
-<img className="side" src="/img/editor/game-tab.jpg" alt="The Game tab" width="370" />
+<img className="side" src="/img/editor/game-tab.jpg" alt="Game tab with Mode Preset, Player Config and GameObject categories" width="330" />
 
-1. **Modes:** the game modes this game supports. Pick at least one.
-2. **Add Component:** add game-wide components, such as GlobalAudio for music.
-3. **Environment:** time of day, weather, sky, fog and ocean.
-4. **MapBounds**, **Camera** and **Minimap.** These three and Environment are always there and can't be removed.
-
-Under Modes, **Game Logic → Edit** changes the weapons, projectiles and effects in this game. See [Weapons and effects](./weapons).
+1. **Mode Preset** sets the rules for this game. Pick one.
+2. **Player Config** sets the health and movement of players. See [Players and entities](./entities).
+3. **Edit** opens the [GameObjects](./gameobjects) library for Entities, Vehicles, Items, Projectiles or Effects.
+4. **Components** holds Environment, MapBounds and Camera. Click **+** to add game-wide components such as GlobalAudio. In Custom, the **Minimap** switch controls the minimap.
 
 ## Game modes
 
@@ -22,11 +20,15 @@ Under Modes, **Game Logic → Edit** changes the weapons, projectiles and effect
 |---|---|---|---|---|
 | **Team Deathmatch** | 2 | 100 kills | 6 min | Spawn points |
 | **Free For All** | None | 30 kills | 6 min | Spawn points |
-| **Ground War** (GroundWar in the editor) | 2 | Capture the zones | 10 min | 3 or more Zones |
+| **Ground War** | 2 | Capture the zones | 10 min | 3 or more Zones |
 | **Conquest** | 2 | 100 points | 8 min | 1 or more Zones |
 | **Search and Destroy** | 2 | 4 rounds | 2 min a round | Zones A and B |
+| **Parkour** | Friendly | Checkpoints | 30 min | A starting spawn and checkpoint triggers |
+| **Custom** | None | 30 kills | 6 min | Spawn points |
+| **Battle Royale** | Solo | Last survivor | Shrinking play area | At least 2 players and map bounds |
+| **Zombies** | Survivors vs zombies | Survive waves | Until the team falls | Separate spawns for teams 0 and 1 |
 
-Players who press play on your game, and **Test**, get the first ticked mode in this order: Team Deathmatch, GroundWar, Free For All, Conquest, Search and Destroy. A new game has Team Deathmatch ticked: untick it to play another mode first. Teams are drawn from US, RU, CN and DE; team modes use the first two.
+**Test** uses the selected preset. A new game defaults to **Custom**. For a team game, add spawn points for both teams before testing.
 
 ### Spawn points
 
@@ -63,6 +65,14 @@ One team attacks two bomb sites, the other defends them. Each player has one lif
 | Swap sides | After 3 rounds |
 | Win | First to 4 rounds. At 3–3, one more round decides it, and the team with more kills attacks |
 | Start | Once both teams have a player. To play alone, host with **Fill with bots** |
+
+### Zombies
+
+1. Set **Mode Preset** to **Zombies**. Leave **Player Config** on **Player** or your survivor config.
+2. Place a **Spawnpoint** blueprint for survivors with **Team** 0. Put several more around the arena with **Team** 1 for zombies. Leave a clear route from each entrance.
+3. [Bake the navmesh](#navmesh), save and host a match. Check that each entrance works and the zombies can reach the players.
+
+The first round sends four zombies, then each round adds two. The time between spawns drops from two seconds to half a second over successive rounds. Up to 16 zombies can be alive at once. Players have one life. The match ends when no survivors remain. To add an independent enemy, [place an Entity](./entities#spawn-an-entity).
 
 ## Environment
 

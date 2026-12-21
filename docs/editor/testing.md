@@ -9,7 +9,7 @@ Click **Test** in the editor's top bar. Your game opens in another tab, and you 
 
 ![The test tab, with your game loaded behind the menu](/img/editor/test-tab.jpg)
 
-- The test uses your game's first ticked mode. See [Game modes](./game-setup#game-modes).
+- The test uses **Game → Mode Preset**. See [Game modes](./game-setup#game-modes).
 - In Search and Destroy you always attack, so you can carry and plant the bomb on your own.
 - Click in the game to start playing.
 - Keep the editor open. After a change, click **Test** again and the same tab reloads with the new version.

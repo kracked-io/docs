@@ -46,6 +46,27 @@ Every tool the editor offers. Inputs ending in `*` are required. `[x, y, z]` pos
 - A Trigger's `actionData` takes the chosen action's options, such as `{ "target": "All Players" }`. `describe_types` lists them per action. Put `actionId` before `actionData` in the same call.
 - Components are keyed by name, so the tools reach only the first of a kind on an object, such as the first Trigger.
 
+### Place an armed entity
+
+Call `describe_types` for `Map`, `Entity`, `Inventory` and `AI` to check the choices in this game. The map's `playerDefinition` selects the player config. An Entity uses `definition` for its own config. The available names come from [GameObjects](../editor/gameobjects).
+
+For example, pass this to `add_objects` to place a melee enemy. Replace the position with one on your terrain and choose a team hostile to the players.
+
+```json
+{
+  "objects": [
+    {
+      "type": "Entity",
+      "position": [0, 2, 0],
+      "options": { "definition": "Zombie", "team": "RU", "rspwnTim": 5 },
+      "components": { "Inventory": { "sltw0": "Hands" }, "AI": {} }
+    }
+  ]
+}
+```
+
+Read the returned IDs with `get_objects` to check the applied settings. Bake a navmesh and check the AI in a hosted match. For automatic waves, use the [Zombies preset](../editor/game-setup#zombies) instead of placing each attacker.
+
 ## Blueprints
 
 | Tool | What it does |
@@ -56,6 +77,8 @@ Every tool the editor offers. Inputs ending in `*` are required. `[x, y, z]` pos
 | `delete_blueprint(name*)` | Delete a saved blueprint |
 
 ## Terrain
+
+For realistic landscapes, [prepare a real elevation grid](/ai#mountains-and-valleys) before calling `set_terrain_heights`. Pass at least two rows of equal length with at least two numeric samples per row. Use `set` for absolute heights and `add` for offsets.
 
 | Tool | What it does |
 |---|---|

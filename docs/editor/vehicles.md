@@ -5,7 +5,7 @@ title: Vehicles
 
 # Vehicles
 
-Players can get in and drive **Car**, **Tank**, **Turret**, **Boat**, **Helicopter**, **Walker**, **Train** and **Airplane**. Add one from the Objects bar like any other object.
+Players can get in and drive **Car**, **Tank**, **Turret**, **Boat**, **Helicopter**, **Walker**, **Train** and **Airplane**. Drag **Vehicle** from **Objects**, then select its **Config**. To make a variant, open **Game → Vehicles → Edit**, duplicate a template and edit its settings. The [GameObjects](./gameobjects) picker links each seat to its items.
 
 A vehicle can use one of the game's models or [one you uploaded](./assets). The game finds the wheels, seats, guns and lights in your model by their names, so a model set up in Blender works with no extra setup in the editor.
 
@@ -44,7 +44,7 @@ Every vehicle has a **Model**, a **Team** (Neutral by default) and **Locked**. E
 1. Build the model in Blender and name its parts as below.
 2. Export it with **File → Export → glTF 2.0** as **glTF Binary (.glb)**. Keep **+Y Up** ticked, leave compression off, and tick **Include → Custom Properties** if you set any.
 3. Upload it in **File → My Files → Models**, in the **Vehicles** category. See [Uploading assets](./assets).
-4. Select the vehicle, click the button next to **Model** and pick it from **My Models**.
+4. Open **Game → Vehicles → Edit**, duplicate the vehicle type and click its **model** value to pick the upload. Save it and choose that **Config** on the placed Vehicle.
 5. [Test](./testing) it: get in every seat, drive, shoot, and check the wheels touch the ground.
 
 An AI agent can do the Blender part for you: see [Blender](../ai/blender).

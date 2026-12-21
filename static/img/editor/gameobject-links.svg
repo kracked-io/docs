@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 478" role="img" aria-labelledby="title desc">
+  <title id="title">How a guard fires a fireball</title>
+  <desc id="desc">The guard's Inventory equips the Fire Staff. Its projectile is Fireball. The projectile repeats Flare in flight and triggers Fireball Impact on destruction.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6" fill="#8eb5cf"/></marker>
+    <g id="box"><rect width="308" height="77" rx="7" fill="#172433" stroke="#47637d"/></g>
+  </defs>
+  <rect width="700" height="478" rx="10" fill="#0e1722"/>
+  <g stroke="#8eb5cf" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <path d="M350 95v35"/><path d="M350 209v35"/>
+    <path d="M350 323v22H178v42"/><path d="M350 345h172v42"/>
+  </g>
+  <use href="#box" x="196" y="18"/><use href="#box" x="196" y="132"/><use href="#box" x="196" y="246"/>
+  <use href="#box" x="24" y="389"/><use href="#box" x="368" y="389"/>
+  <g fill="none" stroke="#7ed7ff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="237" cy="46" r="10"/><path d="M218 75c0-22 38-22 38 0Z"/>
+    <path d="M218 191l28-28m-6-6 12 12m-6-6 2-12 11-3-1 11Z"/>
+    <path d="M214 278h15m-21 8h17m-11 8h15"/><circle cx="245" cy="286" r="13" fill="#f79b42" stroke="#ffce83"/>
+    <path stroke="#ffce83" d="M53 424l9-2 3-12 3 12 9 2-9 3-3 12-3-12Zm-9 17h8m-4-4v8m28-37h8m-4-4v8"/>
+    <path stroke="#ff9d62" d="m408 405 5 13 14-6-7 13 11 8-14 1 1 13-10-9-10 9 1-13-14-1 11-8-7-13 14 6Z"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-weight="700" fill="#fff" font-size="23">
+    <text x="279" y="75">Guard</text><text x="279" y="189">Fire Staff</text><text x="279" y="303">Fireball</text>
+    <text x="100" y="446">Flare</text><text x="444" y="446">Fireball Impact</text>
+    <g font-size="14" letter-spacing="1.3" fill="#8edbff">
+      <text x="279" y="47">ENTITY</text><text x="279" y="161">ITEM</text><text x="279" y="275">PROJECTILE</text>
+      <g fill="#ffbc7f"><text x="100" y="418">EFFECT · IN FLIGHT</text><text x="444" y="418">EFFECT · ON HIT</text></g>
+    </g>
+  </g>
+  <g font-family="monospace" font-size="16" fill="#c4d9e9">
+    <text x="365" y="119">Inventory · w0</text><text x="365" y="233">projectile</text>
+    <text x="194" y="373">opts.visualEffect</text><text x="538" y="373">opts.effect</text>
+  </g>
+</svg>

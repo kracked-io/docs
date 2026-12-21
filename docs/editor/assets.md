@@ -41,6 +41,7 @@ An animation `.glb` must contain at least one clip.
 - **Models:** add a **Mesh** and pick your model with the button next to **Model**. Vehicles take uploaded models too: see [Your own vehicle model](./vehicles#your-own-vehicle-model).
 - **Textures:** pick them in a [Material](./components#material) or the terrain's texture slots.
 - **Sounds:** pick them in [GlobalAudio or PositionalAudio](./components#sound).
+- **Animations** can drive a [character](./entities) or an [item action](./weapons#make-a-fireball). Match the skeleton of the character using the clip.
 
 The pickers list your own uploads. When you publish, the game keeps its own copy of every file it uses.
 
