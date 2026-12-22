@@ -17,7 +17,7 @@ If the browser blocks the new tab, click **Test** in the editor once (or open `k
 
 ## A test run
 
-1. `test_map`: loads the game and returns its status. Pass `mode` to test a game mode other than the game's first: `Team Deathmatch`, `GroundWar`, `Free For All`, `Conquest`, `Search and Destroy`, or 0–4.
+1. `test_map`: loads the game and returns its status. Set **Game → Mode Preset** before testing to choose a mode such as Rush.
 2. `test_spawn`, then `test_view`: what does the player see at the spawn?
 3. Walk the main routes with `test_input`, and jump to far areas with `test_teleport`. Take a `test_view` at each stop. Can the player get there? Is anything floating, sunk or in the way?
 4. `test_status` for errors.

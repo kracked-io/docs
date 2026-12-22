@@ -11,6 +11,7 @@ Click **Test** in the editor's top bar. Your game opens in another tab, and you 
 
 - The test uses **Game → Mode Preset**. See [Game modes](./game-setup#game-modes).
 - In Search and Destroy you always attack, so you can carry and plant the bomb on your own.
+- In [Rush](./game-setup#rush), hold **F** at either site to plant. Release and hold **F** again to test defusing, or let the charge detonate to advance.
 - Click in the game to start playing.
 - Keep the editor open. After a change, click **Test** again and the same tab reloads with the new version.
 - If your browser blocks the new tab, allow pop-ups for kracked.io.
@@ -33,7 +34,7 @@ Press **T** to open the chat box at the bottom left of the test tab, then type a
 - **Gaps:** look for floating objects, objects sunk into the ground, and holes you can fall through.
 - **Play area:** leave the bounds and check the warning.
 - **Vehicles:** get in each one and drive it.
-- **Zones:** walk into each Zone and check its outline and flag. Capturing zones, kill scores and Triggers only run in a hosted game. Search and Destroy rounds do run in a test.
+- **Zones:** walk into each Zone and check its outline and flag. Capturing zones, kill scores and Triggers only run in a hosted game. Rush sectors and Search and Destroy rounds do run in a test.
 
 The test has you alone in the game. To check bots and a full match, publish it and host a match with **Fill with bots** on. See [Publishing](./publishing#after-publishing).
 

@@ -20,7 +20,7 @@ Click empty space to deselect, then open **Game**.
 |---|---|---|---|---|
 | **Team Deathmatch** | 2 | 100 kills | 6 min | Spawn points |
 | **Free For All** | None | 30 kills | 6 min | Spawn points |
-| **Ground War** | 2 | Capture the zones | 10 min | 3 or more Zones |
+| **Rush** | 2 | Clear every sector or exhaust attacker tickets | 45 s per charge | Pairs of Zones and team spawns |
 | **Conquest** | 2 | 100 points | 8 min | 1 or more Zones |
 | **Search and Destroy** | 2 | 4 rounds | 2 min a round | Zones A and B |
 | **Parkour** | Friendly | Checkpoints | 30 min | A starting spawn and checkpoint triggers |
@@ -41,12 +41,20 @@ Players appear at objects with a [SpawnPoint](./components#spawn-points) compone
 
 ### Zones
 
-Ground War, Conquest and Search and Destroy are played over [Zones](./paths#zones).
+Rush, Conquest and Search and Destroy are played over [Zones](./paths#zones).
 
-- **Ground War:** the zones are a front line, taken in order of **Zone ID**. The first zone starts owned by the first team and the third by the second team. Place at least 3, in order across the play area.
 - **Conquest:** each kill scores a point, and a team holding most of the zones scores every second. The team with more players in a zone takes it.
-- Zones marked **Optional** don't count toward the line in Ground War.
 - **Tools → Other → Assign Points** numbers every Zone in order.
+
+### Rush
+
+Team 0 attacks and Team 1 defends. Destroying either site moves both teams' spawns to the next sector. Living players stay where they are. The attackers win by clearing the last sector.
+
+1. Place two **Zones** per sector. Set **Zone ID** to A and B for sector 1, C and D for sector 2, and so on up to I and J. Keep the center of each Zone clear for the case.
+2. Place a **Spawn Point** for each team in each sector. Set **Team** to 0 or 1 and **Rush Sector** to the sector number. Leave **Rush Sector** at 0 only for spawns that should work throughout the match.
+3. Hold **F** at either case for 5 seconds to plant. Any attacker can plant. Defenders have 45 seconds to get there and hold **F** for 7.5 seconds. Defusing reopens both sites.
+
+Attackers start each sector with 75 tickets and lose one per death. At zero tickets defenders win unless a charge is ticking. If it detonates, the attackers still take the sector.
 
 ### Search and Destroy
 
